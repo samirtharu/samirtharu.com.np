@@ -677,7 +677,7 @@ function initLeafletMap() {
   // Attach marker
   mapMarker = L.marker(sfCoords, { icon: customIcon })
     .addTo(leafletMap)
-    .bindPopup(`<strong style="font-family: 'Outfit', sans-serif;">Alex Carter's Office</strong><br/>SoMa District, San Francisco, CA`)
+    
     .openPopup();
 }
 
